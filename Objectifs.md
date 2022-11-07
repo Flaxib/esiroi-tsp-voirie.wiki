@@ -5,9 +5,9 @@ Compte rendu : *Lien du fichier sur google drive*
 - Faire un tableau comparatif (pour/contre) pour évaluer IGN API et PGRouting
 - Créer le [[product backlog](https://www.unow.fr/blog/le-coin-des-experts/product-backlog-projet-scrum/)](https://www.unow.fr/blog/le-coin-des-experts/product-backlog-projet-scrum/) listant les [[User Story](https://www.atlassian.com/fr/agile/project-management/user-stories)](https://www.atlassian.com/fr/agile/project-management/user-stories) envisagé à l’heure actuelle.
 - Première étape de code, “Afficher la voirie sur une carte” : 
-- BDD : PostgreSQL + utiliser PGRouting pour peupler la BDD avec un BD TOPO
-- Serveur : Python + Django (Serveur d’API)
-- Client : Leaflet + Vuejs
+    - BDD : PostgreSQL + utiliser PGRouting pour peupler la BDD avec un BD TOPO
+    - Serveur : Python + Django (Serveur d’API)
+    - Client : Leaflet + Vuejs
 
 # Semaine 2
 
