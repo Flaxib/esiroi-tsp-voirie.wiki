@@ -1,4 +1,4 @@
-#CAHIER DES CHARGES
+# CAHIER DES CHARGES
 
 ## **1 - Contexte**
 Flaxib est une jeune startup réunionnaise qui a pour vocation d’accroître l’utilisation des transports en commun en milieu urbain et plus généralement de diminuer la part de l’utilisation de la voiture individuelle au quotidien.
@@ -18,7 +18,7 @@ Soit le calcul du temps de passage d'un bus sur une arête (entre 2 nœuds) d'un
 
 
 
-## **3 - Objectifs du projet **
+## **3 - Objectifs du projet**
  Notre implication sur le projet :
 Grâce aux informations obtenues avec la BDTOPO d’IGN, nous avons générer des cartes permettant d’établir une cartographie de l’île grâce à QGIS. Pour estimer le temps de trajet le plus court entre les stations et les établissements, nous allons prendre en compte les différentes arêtes entre les nœuds pour estimer une durée. Les valeurs que nous allons trouver pourront être mises en parallèle avec les données fournis par IGN, ou par des expériences faites en temps réelles.
 Afficher la voirie va nous permettre de faire le tri sur les données à prendre en compte. De nombreux facteurs externes peuvent influencer sur le temps de trajet entre 2 nœuds.
@@ -36,7 +36,7 @@ Si le temps est suffisant, une page web permettant l’affichage de nos résulta
 
 
 
-## **5 - Dates importantes **
+## **5 - Dates importantes**
 
 Soutenance de mi-parcours (15 minutes) : 16 décembre 2022
 Soutenance 3 avril (12 minutes) : uniquement pour les 4eme année et leur départ
