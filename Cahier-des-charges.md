@@ -1,4 +1,4 @@
-#**CAHIER DES CHARGES** 
+#CAHIER DES CHARGES
 
 ## **1 - Contexte**
 Flaxib est une jeune startup réunionnaise qui a pour vocation d’accroître l’utilisation des transports en commun en milieu urbain et plus généralement de diminuer la part de l’utilisation de la voiture individuelle au quotidien.
