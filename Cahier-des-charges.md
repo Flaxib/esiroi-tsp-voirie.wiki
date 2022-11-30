@@ -22,9 +22,12 @@ Soit le calcul du temps de passage d'un bus sur une arête (entre 2 nœuds) d'un
 ## **3 - Objectifs du projet**
  Notre implication sur le projet :
 Grâce aux informations obtenues avec la BDTOPO d’IGN, nous avons générer des cartes permettant d’établir une cartographie de l’île grâce à QGIS. Pour estimer le temps de trajet le plus court entre les stations et les établissements, nous allons prendre en compte les différentes arêtes entre les nœuds pour estimer une durée. Les valeurs que nous allons trouver pourront être mises en parallèle avec les données fournis par IGN, ou par des expériences faites en temps réelles.
+
 Afficher la voirie va nous permettre de faire le tri sur les données à prendre en compte. De nombreux facteurs externes peuvent influencer sur le temps de trajet entre 2 nœuds.
-        	Nous allons proposer un comparatif des algorithmes de résolution du problème de prédictibilité des temps de trajet. Pour l’instant nous avons fait le choix d’utiliser l’algorithme de DIJKSTRA. 
-        	On utilisera les bibliothèques que fournit PGRouting pour utiliser l’algorithme de DIJKSTRA dans le calcul du plus court trajet. 
+
+Nous allons proposer un comparatif des algorithmes de résolution du problème de prédictibilité des temps de trajet. Pour l’instant nous avons fait le choix d’utiliser l’algorithme de DIJKSTRA. 
+
+On utilisera les bibliothèques que fournit PGRouting pour utiliser l’algorithme de DIJKSTRA dans le calcul du plus court trajet. 
 
 
 
@@ -39,6 +42,6 @@ Si le temps est suffisant, une page web permettant l’affichage de nos résulta
 
 ## **5 - Dates importantes**
 
-Soutenance de mi-parcours (15 minutes) : 16 décembre 2022
-Soutenance 3 avril (12 minutes) : uniquement pour les 4eme année et leur départ
-Soutenance de fin de projet : pas de date précise pour le moment 
+- Soutenance de mi-parcours (15 minutes) : 16 décembre 2022
+- Soutenance 3 avril (12 minutes) : uniquement pour les 4eme année et leur départ
+- Soutenance de fin de projet : pas de date précise pour le moment 
