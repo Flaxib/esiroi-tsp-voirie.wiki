@@ -12,6 +12,7 @@ Le but du Graphicage Scolaire est de pouvoir générer les trajets des véhicule
 ## **2 - Problèmes**
 Notre objectif principal est de trouver le chemin le plus court (et non le plus rapide) pour l’optimisation de la logistique scolaire. Nous devrons prendre en compte la topologie de l’île de la Réunion tel que l’altitude, les virages ou encore la largeur de certains axes.
 
+
 Le projet consiste à définir l’impact de la cartographie réunionnaise sur les temps de trajet des transports scolaire.
 Soit le calcul du temps de passage d'un bus sur une arête (entre 2 nœuds) d'une carte.
 
