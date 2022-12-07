@@ -13,7 +13,7 @@ Dans le contexte de l’île de la Réunion, la cartographie de montagne qui est
 
 Grâce aux données fournies par l’Institut national de l’information géographique et forestière (IGN), nous avons accès à une base de données ([BD TOPO](https://geoservices.ign.fr/bdtopo)) regroupant toutes les informations géographiques de l’île de la Réunion, dont les tronçons de route. Elle concentre plusieurs informations comme la largeur de routes, le sens des voies, … Cette base de données ne prend pas en compte le temps de parcours sur les tronçons, car la cartographie n’est pas précisée. A l’aide des informations données,  il est toutefois possible de connaître une estimation de ce temps. PGRouting est une librairie Open Source qui peut être étendue, qui fournit une grande variété d'outils pour la recherche de plus courts chemins.  Il sera donc utilisé dans l’estimation du plus court chemin. Grâce aux algorithmes fournis par PGRouting, il est possible de calculer les trajets les plus courts entre les stations et les établissements.
 
-	Ainsi la cartographie de l’île est l’élément majeur à prendre en compte lors des trajets les plus courts des transports scolaires. Ce [schéma](https://excalidraw.com/#json=FwHhJoRLmld5QEPfkGOKs,d6TMX4aDUXk7D6JV0vFzCA) permet de récapituler ce qui a été dit.
+Ainsi la cartographie de l’île est l’élément majeur à prendre en compte lors des trajets les plus courts des transports scolaires. Ce [schéma](https://excalidraw.com/#json=FwHhJoRLmld5QEPfkGOKs,d6TMX4aDUXk7D6JV0vFzCA) permet de récapituler ce qui a été dit.
 
 
 ## Objectifs du projet 
