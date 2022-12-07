@@ -24,8 +24,9 @@ Grâce aux informations obtenues avec la BDTOPO d’IGN, nous pouvons générer 
 
 Pour estimer le temps de trajet le plus court sur une arête, nous allons nous focaliser sur le temps de trajet entre deux nœuds en prenant en compte les nombreuses contraintes externes liées à la cartographie de l’île. On aura entre autres, la largeur des voies, le gabarit du bus, la tortuosité des routes pour savoir si ce sont des routes de montagne, la congestion du trafic routier, les feux rouges, les sens interdits, la limitation de vitesse, l’angle des virages,... Pour se faire nous allons utiliser le logiciel PGRouting, un extension pour les calculs d’itinéraires sur PostgreSQL. On pourra retrouver des libraires contenant l’algorithme de DIJKSTRA ou encore l’algorithme A*. Un comparatif des algorithmes de résolution du problème de prédictibilité des temps de trajet sera envisageable en temps que travail secondaire, suivant l’avancé du projet. 
 
-	Un benchmark entre l’utilisation de l’IGN API et PGRouting pour le calcul de temps de trajet le plus court sera effectué préalablement.
- Grâce à la base de données fournie, on pourra trouver le temps de trajet d’un bus sur une arête à l’aide de requêtes Python, et Django. 
+Un benchmark entre l’utilisation de l’IGN API et PGRouting pour le calcul de temps de trajet le plus court sera effectué préalablement.
+
+Grâce à la base de données fournie, on pourra trouver le temps de trajet d’un bus sur une arête à l’aide de requêtes Python, et Django. 
 Nos résultats seront visualisés côté client grâce aux outils Leaflet et VueJS. Le but est d’afficher le temps nécessaire pour parcourir un tronçon de route via une application web.
 
  Les valeurs que nous allons trouver seront mises en parallèle avec les données fournies par IGN, ou avec des expériences en temps réel.
